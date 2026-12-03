@@ -1,0 +1,144 @@
+{
+  "brand": {
+    "en": "Devgiri Dental Solutions",
+    "mr": "देवगिरी डेन्टल सोल्युशन्स"
+  },
+  "tagline": {
+    "en": "At the service of your smile",
+    "mr": "आपल्या हास्याच्या सेवेत"
+  },
+  "motto": {
+    "en": "A happy mouth is a happy body",
+    "mr": "निरोगी मुख, निरोगी शरीर"
+  },
+  "since": {
+    "en": "Since 2009",
+    "mr": "स्थापना २००९"
+  },
+  "city": {
+    "en": "Latur",
+    "mr": "लातूर"
+  },
+  "address": {
+    "en": "Beside Reliance Trends, Khardekar Stop, Ausa Road, Latur, Maharashtra 413531",
+    "mr": "रिलायन्स ट्रेंड्सच्या बाजूला, खर्डेकर स्टॉप, औसा रोड, लातूर, महाराष्ट्र ४१३५३१"
+  },
+  "nav": {
+    "home": {
+      "en": "Home",
+      "mr": "मुख्यपृष्ठ"
+    },
+    "about": {
+      "en": "About",
+      "mr": "आमच्याविषयी"
+    },
+    "services": {
+      "en": "Treatments",
+      "mr": "उपचार"
+    },
+    "doctors": {
+      "en": "Doctors",
+      "mr": "डॉक्टर"
+    },
+    "timeline": {
+      "en": "Tooth Timeline",
+      "mr": "दातांचा प्रवास"
+    },
+    "library": {
+      "en": "Health Library",
+      "mr": "आरोग्य माहिती"
+    },
+    "faq": {
+      "en": "FAQ",
+      "mr": "प्रश्नोत्तरे"
+    },
+    "contact": {
+      "en": "Contact",
+      "mr": "संपर्क"
+    }
+  },
+  "actions": {
+    "book": {
+      "en": "Request appointment",
+      "mr": "अपॉइंटमेंट विनंती"
+    },
+    "call": {
+      "en": "Call",
+      "mr": "फोन करा"
+    },
+    "directions": {
+      "en": "Get directions",
+      "mr": "पत्ता नकाशावर पहा"
+    },
+    "readMore": {
+      "en": "Read more",
+      "mr": "अधिक वाचा"
+    },
+    "allServices": {
+      "en": "View all treatments",
+      "mr": "सर्व उपचार पहा"
+    },
+    "menu": {
+      "en": "Menu",
+      "mr": "मेनू"
+    },
+    "close": {
+      "en": "Close",
+      "mr": "बंद करा"
+    },
+    "skip": {
+      "en": "Skip to content",
+      "mr": "मुख्य मजकुराकडे जा"
+    },
+    "language": {
+      "en": "Language",
+      "mr": "भाषा"
+    },
+    "pause": {
+      "en": "Pause motion",
+      "mr": "हालचाल थांबवा"
+    },
+    "play": {
+      "en": "Play motion",
+      "mr": "हालचाल सुरू करा"
+    }
+  },
+  "footer": {
+    "explore": {
+      "en": "Explore",
+      "mr": "विभाग"
+    },
+    "contact": {
+      "en": "Contact",
+      "mr": "संपर्क"
+    },
+    "legal": {
+      "en": "Legal",
+      "mr": "कायदेशीर"
+    },
+    "privacy": {
+      "en": "Privacy policy",
+      "mr": "गोपनीयता धोरण"
+    },
+    "disclaimer": {
+      "en": "Medical disclaimer",
+      "mr": "वैद्यकीय अस्वीकरण"
+    },
+    "rights": {
+      "en": "All rights reserved.",
+      "mr": "सर्व हक्क राखीव."
+    },
+    "crafted": {
+      "en": "Designed and developed by",
+      "mr": "संकल्पना व निर्मिती"
+    },
+    "note": {
+      "en": "The information on this website is for patient education only. It is not a substitute for examination and advice by a registered dentist.",
+      "mr": "या संकेतस्थळावरील माहिती केवळ रुग्ण-जागृतीसाठी आहे. नोंदणीकृत दंतवैद्याच्या तपासणीला व सल्ल्याला ती पर्याय नाही."
+    },
+    "terms": {
+      "en": "Terms of use",
+      "mr": "वापराच्या अटी"
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "title": {
+      "en": "Contact and Appointment",
+      "mr": "संपर्क व अपॉइंटमेंट"
+    },
+    "description": {
+      "en": "Address, phone numbers, map and appointment request for Devgiri Dental Solutions, Ausa Road, Latur.",
+      "mr": "देवगिरी डेन्टल सोल्युशन्स, औसा रोड, लातूर यांचा पत्ता, फोन क्रमांक, नकाशा आणि अपॉइंटमेंट विनंती."
+    }
+  },
+  "title": {
+    "en": "Contact us",
+    "mr": "संपर्क साधा"
+  },
+  "intro": {
+    "en": "Please call ahead to confirm clinic timings.",
+    "mr": "दवाखान्याची वेळ निश्चित करण्यासाठी आधी फोन करा."
+  },
+  "addressLabel": {
+    "en": "Address",
+    "mr": "पत्ता"
+  },
+  "phoneLabel": {
+    "en": "Phone",
+    "mr": "फोन"
+  },
+  "hoursLabel": {
+    "en": "Timings",
+    "mr": "वेळ"
+  },
+  "hoursUnknown": {
+    "en": "Call to confirm",
+    "mr": "फोन करून खात्री करा"
+  },
+  "form": {
+    "title": {
+      "en": "Appointment request",
+      "mr": "अपॉइंटमेंट विनंती"
+    },
+    "name": {
+      "en": "Your name",
+      "mr": "तुमचे नाव"
+    },
+    "doctor": {
+      "en": "Dentist",
+      "mr": "दंतवैद्य"
+    },
+    "date": {
+      "en": "Preferred date",
+      "mr": "सोयीची तारीख"
+    },
+    "reason": {
+      "en": "Reason for visit (optional)",
+      "mr": "भेटीचे कारण (ऐच्छिक)"
+    },
+    "submit": {
+      "en": "Continue on WhatsApp",
+      "mr": "व्हॉट्सॲपवर पुढे जा"
+    },
+    "consent": {
+      "en": "I agree to share these details with the clinic through WhatsApp.",
+      "mr": "ही माहिती व्हॉट्सॲपद्वारे दवाखान्याला पाठवण्यास माझी संमती आहे."
+    },
+    "note": {
+      "en": "This website does not store your details. Do not use this form for emergencies.",
+      "mr": "हे संकेतस्थळ तुमची माहिती साठवत नाही. तातडीच्या प्रसंगी हा फॉर्म वापरू नका."
+    },
+    "message": {
+      "en": "Hello, I would like to request an appointment.",
+      "mr": "नमस्कार, मला अपॉइंटमेंट हवी आहे."
+    }
+  },
+  "map": {
+    "title": {
+      "en": "Find us",
+      "mr": "आम्ही कुठे आहोत"
+    },
+    "load": {
+      "en": "Show map",
+      "mr": "नकाशा दाखवा"
+    },
+    "note": {
+      "en": "Loading the map connects you to Google.",
+      "mr": "नकाशा सुरू केल्यास तुमचा ब्राउझर Google शी जोडला जातो."
+    }
+  }
+}

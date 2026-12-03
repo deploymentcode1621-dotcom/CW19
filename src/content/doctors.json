@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "title": {
+      "en": "Dr. Ganesh Panhale and Dr. Nilam Panhale, Dentists",
+      "mr": "दंतवैद्य डॉ. गणेश पन्हाळे आणि डॉ. निलम पन्हाळे"
+    },
+    "description": {
+      "en": "Qualifications and experience of the dentists at Devgiri Dental Solutions, Latur.",
+      "mr": "देवगिरी डेन्टल सोल्युशन्स, लातूर येथील दंतवैद्यांचे शिक्षण व अनुभव."
+    }
+  },
+  "title": {
+    "en": "Our dentists",
+    "mr": "आमचे दंतवैद्य"
+  },
+  "intro": {
+    "en": "Qualifications and professional experience.",
+    "mr": "शैक्षणिक पात्रता आणि व्यावसायिक अनुभव."
+  },
+  "regLabel": {
+    "en": "State Dental Council registration no.",
+    "mr": "राज्य दंत परिषद नोंदणी क्र."
+  },
+  "items": [
+    {
+      "id": "ganesh",
+      "name": {
+        "en": "Dr. Ganesh Panhale",
+        "mr": "डॉ. गणेश पन्हाळे"
+      },
+      "degree": {
+        "en": "B.D.S.",
+        "mr": "बी.डी.एस."
+      },
+      "focus": {
+        "en": "Dental implants and fixed teeth",
+        "mr": "डेंटल इम्प्लांट व फिक्स दात"
+      },
+      "journey": [
+        {
+          "year": {
+            "en": "2006",
+            "mr": "२००६"
+          },
+          "text": {
+            "en": "B.D.S., Aurangabad",
+            "mr": "औरंगाबाद येथून बी.डी.एस. पदवी"
+          }
+        },
+        {
+          "year": {
+            "en": "1 yr",
+            "mr": "१ वर्ष"
+          },
+          "text": {
+            "en": "Dental implant fellowship, Mumbai",
+            "mr": "मुंबई येथे डेंटल इम्प्लांट फेलोशिप"
+          }
+        },
+        {
+          "year": {
+            "en": "1 yr",
+            "mr": "१ वर्ष"
+          },
+          "text": {
+            "en": "Practice in Pune",
+            "mr": "पुणे येथे प्रॅक्टिस"
+          }
+        },
+        {
+          "year": {
+            "en": "2009",
+            "mr": "२००९"
+          },
+          "text": {
+            "en": "Private practice at Vyapari Dharmashala Sankul, Gandhi Chowk, Latur",
+            "mr": "व्यापारी धर्मशाळा संकुल, गांधी चौक, लातूर येथे खासगी प्रॅक्टिस"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nilam",
+      "name": {
+        "en": "Dr. Nilam Jadhav Panhale",
+        "mr": "डॉ. निलम जाधव पन्हाळे"
+      },
+      "degree": {
+        "en": "B.D.S.",
+        "mr": "बी.डी.एस."
+      },
+      "focus": {
+        "en": "Root canal treatment",
+        "mr": "रूट कॅनाल ट्रीटमेंट"
+      },
+      "journey": [
+        {
+          "year": {
+            "en": "2006",
+            "mr": "२००६"
+          },
+          "text": {
+            "en": "B.D.S., Aurangabad",
+            "mr": "औरंगाबाद येथून बी.डी.एस. शिक्षण"
+          }
+        },
+        {
+          "year": {
+            "en": "PGCE",
+            "mr": "PGCE"
+          },
+          "text": {
+            "en": "Root canal training (PGCE), Wardha",
+            "mr": "वर्धा येथून रूट कॅनाल प्रशिक्षण (PGCE)"
+          }
+        },
+        {
+          "year": {
+            "en": "2 yrs",
+            "mr": "२ वर्षे"
+          },
+          "text": {
+            "en": "Government Rural Hospital, Washi",
+            "mr": "शासकीय ग्रामीण रुग्णालय, वाशी येथे अनुभव"
+          }
+        },
+        {
+          "year": {
+            "en": "2011",
+            "mr": "२०११"
+          },
+          "text": {
+            "en": "Own clinic at Khardekar Stop, Latur",
+            "mr": "खर्डेकर स्टॉप, लातूर येथे स्वतःचे क्लिनिक"
+          }
+        }
+      ]
+    }
+  ],
+  "chart": {
+    "title": {
+      "en": "Two journeys, one clinic",
+      "mr": "दोन प्रवास, एक दवाखाना"
+    },
+    "study": {
+      "en": "B.D.S.",
+      "mr": "बी.डी.एस."
+    },
+    "practice": {
+      "en": "Own practice",
+      "mr": "स्वतःची प्रॅक्टिस"
+    },
+    "today": {
+      "en": "Today",
+      "mr": "आज"
+    }
+  }
+}

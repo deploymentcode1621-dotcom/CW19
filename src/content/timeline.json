@@ -1,0 +1,292 @@
+{
+  "meta": {
+    "title": {
+      "en": "Tooth Eruption Timeline by Age",
+      "mr": "वयानुसार दात येण्याचा क्रम"
+    },
+    "description": {
+      "en": "Interactive chart of milk teeth and permanent teeth: which teeth usually appear at what age.",
+      "mr": "दुधाचे व कायमचे दात साधारण कोणत्या वयात येतात याचा परस्परसंवादी तक्ता."
+    }
+  },
+  "title": {
+    "en": "Tooth timeline",
+    "mr": "दातांचा प्रवास"
+  },
+  "intro": {
+    "en": "Move the slider to see which teeth are usually present at each age.",
+    "mr": "स्लायडर सरकवा आणि प्रत्येक वयात साधारण कोणते दात असतात ते पहा."
+  },
+  "ageLabel": {
+    "en": "Age",
+    "mr": "वय"
+  },
+  "months": {
+    "en": "months",
+    "mr": "महिने"
+  },
+  "years": {
+    "en": "years",
+    "mr": "वर्षे"
+  },
+  "milk": {
+    "en": "Milk teeth",
+    "mr": "दुधाचे दात"
+  },
+  "permanent": {
+    "en": "Permanent teeth",
+    "mr": "कायमचे दात"
+  },
+  "none": {
+    "en": "Not yet visible",
+    "mr": "अजून आलेले नाहीत"
+  },
+  "upper": {
+    "en": "Upper jaw",
+    "mr": "वरचा जबडा"
+  },
+  "lower": {
+    "en": "Lower jaw",
+    "mr": "खालचा जबडा"
+  },
+  "stages": [
+    {
+      "max": 0.5,
+      "title": {
+        "en": "Before the first tooth",
+        "mr": "पहिल्या दातापूर्वी"
+      },
+      "text": {
+        "en": "Wipe the gums gently with a clean, soft cloth.",
+        "mr": "स्वच्छ मऊ कापडाने हिरड्या हलक्या हाताने पुसा."
+      }
+    },
+    {
+      "max": 3,
+      "title": {
+        "en": "Milk teeth arrive",
+        "mr": "दुधाचे दात येतात"
+      },
+      "text": {
+        "en": "Plan a first dental visit by age one. Avoid putting a baby to sleep with a bottle.",
+        "mr": "पहिल्या वाढदिवसापर्यंत दंततपासणी करा. बाळाला बाटली तोंडात ठेवून झोपवू नका."
+      }
+    },
+    {
+      "max": 5,
+      "title": {
+        "en": "Full set of milk teeth",
+        "mr": "दुधाचे सर्व दात"
+      },
+      "text": {
+        "en": "Help your child brush twice a day. Milk teeth matter for chewing, speech and spacing.",
+        "mr": "मुलाला दिवसातून दोनदा ब्रश करण्यास मदत करा. चावणे, बोलणे आणि जागा राखण्यासाठी दुधाचे दात महत्त्वाचे आहेत."
+      }
+    },
+    {
+      "max": 12,
+      "title": {
+        "en": "Mixed teeth",
+        "mr": "मिश्र दंतावस्था"
+      },
+      "text": {
+        "en": "Ask about sealants for new molars and get crowding checked early.",
+        "mr": "नवीन दाढांसाठी सीलंटबाबत विचारा आणि दातांची गर्दी लवकर तपासा."
+      }
+    },
+    {
+      "max": 99,
+      "title": {
+        "en": "Permanent teeth",
+        "mr": "कायमचे दात"
+      },
+      "text": {
+        "en": "These need to last a lifetime. Wisdom teeth may appear between 17 and 25 years.",
+        "mr": "हे दात आयुष्यभर टिकवायचे आहेत. अक्कलदाढा १७ ते २५ वर्षांत येऊ शकतात."
+      }
+    }
+  ],
+  "chart": {
+    "title": {
+      "en": "When teeth usually appear",
+      "mr": "दात साधारण केव्हा येतात"
+    },
+    "note": {
+      "en": "Typical ages only; they vary a great deal from child to child. Source: MSD Manual.",
+      "mr": "ही केवळ सर्वसाधारण वये आहेत; मुलानुसार त्यात बराच फरक असतो. संदर्भ: MSD Manual."
+    },
+    "baby": [
+      {
+        "id": "lci",
+        "name": {
+          "en": "Lower central incisors",
+          "mr": "खालचे मधले पटाशीचे दात"
+        },
+        "from": 5,
+        "to": 10,
+        "range": {
+          "en": "5–10 months",
+          "mr": "५–१० महिने"
+        }
+      },
+      {
+        "id": "uci",
+        "name": {
+          "en": "Upper central incisors",
+          "mr": "वरचे मधले पटाशीचे दात"
+        },
+        "from": 8,
+        "to": 12,
+        "range": {
+          "en": "8–12 months",
+          "mr": "८–१२ महिने"
+        }
+      },
+      {
+        "id": "uli",
+        "name": {
+          "en": "Upper lateral incisors",
+          "mr": "वरचे बाजूचे पटाशीचे दात"
+        },
+        "from": 10,
+        "to": 14,
+        "range": {
+          "en": "10–14 months",
+          "mr": "१०–१४ महिने"
+        }
+      },
+      {
+        "id": "lli",
+        "name": {
+          "en": "Lower lateral incisors",
+          "mr": "खालचे बाजूचे पटाशीचे दात"
+        },
+        "from": 14,
+        "to": 16,
+        "range": {
+          "en": "14–16 months",
+          "mr": "१४–१६ महिने"
+        }
+      },
+      {
+        "id": "fm",
+        "name": {
+          "en": "First molars",
+          "mr": "पहिल्या दाढा"
+        },
+        "from": 12,
+        "to": 20,
+        "range": {
+          "en": "12–20 months",
+          "mr": "१२–२० महिने"
+        }
+      },
+      {
+        "id": "can",
+        "name": {
+          "en": "Canines",
+          "mr": "सुळे"
+        },
+        "from": 16,
+        "to": 24,
+        "range": {
+          "en": "16–24 months",
+          "mr": "१६–२४ महिने"
+        }
+      },
+      {
+        "id": "sm",
+        "name": {
+          "en": "Second molars",
+          "mr": "दुसऱ्या दाढा"
+        },
+        "from": 22,
+        "to": 32,
+        "range": {
+          "en": "22–32 months",
+          "mr": "२२–३२ महिने"
+        }
+      }
+    ],
+    "adult": [
+      {
+        "id": "p1m",
+        "name": {
+          "en": "First molars",
+          "mr": "पहिल्या दाढा"
+        },
+        "from": 5,
+        "to": 7,
+        "range": {
+          "en": "5–7 years",
+          "mr": "५–७ वर्षे"
+        }
+      },
+      {
+        "id": "pin",
+        "name": {
+          "en": "Incisors",
+          "mr": "पटाशीचे दात"
+        },
+        "from": 5,
+        "to": 11,
+        "range": {
+          "en": "5–11 years",
+          "mr": "५–११ वर्षे"
+        }
+      },
+      {
+        "id": "ppm",
+        "name": {
+          "en": "Premolars",
+          "mr": "उपदाढा"
+        },
+        "from": 8,
+        "to": 12,
+        "range": {
+          "en": "8–12 years",
+          "mr": "८–१२ वर्षे"
+        }
+      },
+      {
+        "id": "pca",
+        "name": {
+          "en": "Canines",
+          "mr": "सुळे"
+        },
+        "from": 9,
+        "to": 13,
+        "range": {
+          "en": "9–13 years",
+          "mr": "९–१३ वर्षे"
+        }
+      },
+      {
+        "id": "p2m",
+        "name": {
+          "en": "Second molars",
+          "mr": "दुसऱ्या दाढा"
+        },
+        "from": 10,
+        "to": 13,
+        "range": {
+          "en": "10–13 years",
+          "mr": "१०–१३ वर्षे"
+        }
+      },
+      {
+        "id": "p3m",
+        "name": {
+          "en": "Wisdom teeth",
+          "mr": "अक्कलदाढा"
+        },
+        "from": 17,
+        "to": 25,
+        "range": {
+          "en": "17–25 years",
+          "mr": "१७–२५ वर्षे"
+        }
+      }
+    ]
+  }
+}

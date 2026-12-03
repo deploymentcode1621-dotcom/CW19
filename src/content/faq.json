@@ -1,0 +1,98 @@
+{
+  "title": {
+    "en": "Common questions",
+    "mr": "नेहमीचे प्रश्न"
+  },
+  "items": [
+    {
+      "q": {
+        "en": "Where is the clinic?",
+        "mr": "दवाखाना कुठे आहे?"
+      },
+      "a": {
+        "en": "Beside Reliance Trends, Khardekar Stop, Ausa Road, Latur.",
+        "mr": "रिलायन्स ट्रेंड्सच्या बाजूला, खर्डेकर स्टॉप, औसा रोड, लातूर."
+      }
+    },
+    {
+      "q": {
+        "en": "How do I get an appointment?",
+        "mr": "अपॉइंटमेंट कशी घ्यावी?"
+      },
+      "a": {
+        "en": "Call 75768 18181 or 98524 31431, or use the WhatsApp request form on the contact page. A time is final only after the clinic confirms it.",
+        "mr": "७५७६८ १८१८१ किंवा ९८५२४ ३१४३१ वर फोन करा, अथवा संपर्क पानावरील व्हॉट्सॲप फॉर्म वापरा. दवाखान्याने कळवल्यावरच वेळ निश्चित समजावी."
+      }
+    },
+    {
+      "q": {
+        "en": "Is root canal treatment done in one visit?",
+        "mr": "रूट कॅनाल एकाच भेटीत होते का?"
+      },
+      "a": {
+        "en": "Single-sitting treatment is available for suitable teeth. The dentist decides after examination.",
+        "mr": "योग्य दातांसाठी एकाच भेटीत उपचार उपलब्ध आहे. तपासणीनंतर दंतवैद्य ठरवतात."
+      }
+    },
+    {
+      "q": {
+        "en": "Do you treat children?",
+        "mr": "लहान मुलांवर उपचार होतात का?"
+      },
+      "a": {
+        "en": "Yes. There is a separate room for children, and conscious sedation is available for suitable cases.",
+        "mr": "होय. मुलांसाठी स्वतंत्र कक्ष आहे आणि योग्य रुग्णांसाठी कॉन्शस सेडेशन उपलब्ध आहे."
+      }
+    },
+    {
+      "q": {
+        "en": "Does root canal treatment hurt?",
+        "mr": "रूट कॅनाल करताना दुखते का?"
+      },
+      "a": {
+        "en": "It is done under local anaesthesia. Some tenderness for a few days afterwards is common.",
+        "mr": "हा उपचार भूल देऊन केला जातो. नंतर काही दिवस थोडे दुखणे सामान्य आहे."
+      }
+    },
+    {
+      "q": {
+        "en": "Can everyone have a dental implant?",
+        "mr": "प्रत्येकाला इम्प्लांट बसवता येते का?"
+      },
+      "a": {
+        "en": "No. It depends on bone, gum health, general health and habits. Examination and imaging are needed.",
+        "mr": "नाही. हाड, हिरड्या, एकूण आरोग्य आणि सवयींवर ते अवलंबून असते. तपासणी व एक्स-रे आवश्यक आहेत."
+      }
+    },
+    {
+      "q": {
+        "en": "How often should I have a dental check-up?",
+        "mr": "दंततपासणी किती वेळाने करावी?"
+      },
+      "a": {
+        "en": "Every six to twelve months suits most people, or as your dentist advises.",
+        "mr": "बहुतेकांसाठी सहा ते बारा महिन्यांनी, किंवा दंतवैद्यांच्या सल्ल्यानुसार."
+      }
+    },
+    {
+      "q": {
+        "en": "What should I bring to my visit?",
+        "mr": "येताना काय आणावे?"
+      },
+      "a": {
+        "en": "Previous dental records and X-rays, a list of medicines, and details of any illness or allergy.",
+        "mr": "जुने दंत रिपोर्ट व एक्स-रे, औषधांची यादी आणि आजार किंवा ॲलर्जीची माहिती."
+      }
+    }
+  ],
+  "meta": {
+    "title": {
+      "en": "Frequently Asked Questions",
+      "mr": "नेहमीचे प्रश्न व उत्तरे"
+    },
+    "description": {
+      "en": "Answers about appointments, location, root canals, children's care and implants.",
+      "mr": "अपॉइंटमेंट, पत्ता, रूट कॅनाल, बाल दंतोपचार आणि इम्प्लांट याविषयी उत्तरे."
+    }
+  }
+}

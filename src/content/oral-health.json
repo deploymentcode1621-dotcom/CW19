@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "title": {
+      "en": "Dental Health Library",
+      "mr": "दंत आरोग्य माहिती"
+    },
+    "description": {
+      "en": "How a cavity grows, warning signs, daily care and why oral health matters.",
+      "mr": "कीड कशी वाढते, धोक्याची लक्षणे, रोजची काळजी आणि मौखिक आरोग्याचे महत्त्व."
+    }
+  },
+  "title": {
+    "en": "Why oral health matters",
+    "mr": "मौखिक आरोग्याचे महत्त्व"
+  },
+  "paragraphs": [
+    {
+      "en": "The mouth is often called the gateway to health. Looking after it supports the health of the whole body.",
+      "mr": "मुख हे आरोग्याचे प्रवेशद्वार समजले जाते. तोंड निरोगी असेल तर शरीर निरोगी राहण्यास मदत होते."
+    },
+    {
+      "en": "Research has found links between poor oral health and conditions such as diabetes, stroke, some cancers, rheumatoid arthritis and Alzheimer's disease. A link does not by itself prove that one causes the other.",
+      "mr": "खराब मौखिक आरोग्य आणि मधुमेह, स्ट्रोक, काही कर्करोग, रूमॅटॉईड अर्थरायटिस व अल्झायमर यांसारख्या आजारांमध्ये संबंध असल्याचे संशोधनात आढळले आहे. संबंध असणे म्हणजे एकामुळे दुसरा होतो असे सिद्ध होत नाही."
+    }
+  ],
+  "check": {
+    "title": {
+      "en": "Do you notice any of these?",
+      "mr": "यापैकी काही लक्षणे जाणवतात का?"
+    },
+    "hint": {
+      "en": "Tick what applies. Nothing you tick is saved or sent.",
+      "mr": "लागू असेल ते निवडा. तुमची निवड कुठेही साठवली किंवा पाठवली जात नाही."
+    },
+    "signs": [
+      {
+        "en": "Bad breath that does not go away",
+        "mr": "तोंडातून सतत दुर्गंधी"
+      },
+      {
+        "en": "Bleeding or pus from the gums",
+        "mr": "हिरड्यांतून रक्त किंवा पू येणे"
+      },
+      {
+        "en": "Cavities in the teeth",
+        "mr": "दातांना कीड"
+      },
+      {
+        "en": "Toothache",
+        "mr": "दातदुखी"
+      },
+      {
+        "en": "Mouth ulcers",
+        "mr": "तोंडात व्रण येणे"
+      },
+      {
+        "en": "Any change inside the cheeks",
+        "mr": "गालाच्या आतील भागात कोणताही बदल"
+      },
+      {
+        "en": "An ulcer that does not heal",
+        "mr": "न भरून येणारा अल्सर"
+      }
+    ],
+    "none": {
+      "en": "Even without symptoms, a routine check-up every six to twelve months is sensible.",
+      "mr": "लक्षणे नसली तरी सहा ते बारा महिन्यांनी दंततपासणी करणे हितावह आहे."
+    },
+    "some": {
+      "en": "Please see a dentist as soon as you can. This checklist is not a diagnosis.",
+      "mr": "कृपया लवकरात लवकर दंतवैद्याचा सल्ला घ्या. ही यादी म्हणजे निदान नाही."
+    }
+  },
+  "habits": {
+    "title": {
+      "en": "Everyday care",
+      "mr": "रोजची काळजी"
+    },
+    "items": [
+      {
+        "en": "Brush twice a day with a fluoride toothpaste",
+        "mr": "फ्लोराइड टूथपेस्टने दिवसातून दोनदा दात घासा"
+      },
+      {
+        "en": "Clean between the teeth daily",
+        "mr": "दातांच्या फटी रोज स्वच्छ करा"
+      },
+      {
+        "en": "Limit sugary food and drinks",
+        "mr": "गोड पदार्थ व पेये कमी घ्या"
+      },
+      {
+        "en": "Avoid tobacco and areca nut",
+        "mr": "तंबाखू व सुपारी टाळा"
+      },
+      {
+        "en": "Visit a dentist regularly",
+        "mr": "नियमित दंततपासणी करा"
+      }
+    ]
+  },
+  "heading": {
+    "en": "Health library",
+    "mr": "आरोग्य माहिती"
+  },
+  "cavity": {
+    "title": {
+      "en": "How a cavity grows",
+      "mr": "दाताची कीड कशी वाढते"
+    },
+    "hint": {
+      "en": "Select a stage to see how deep the decay has reached.",
+      "mr": "कीड किती खोल पोहोचली आहे ते पाहण्यासाठी टप्पा निवडा."
+    },
+    "feelLabel": {
+      "en": "What you may notice",
+      "mr": "काय जाणवू शकते"
+    },
+    "careLabel": {
+      "en": "Usual care",
+      "mr": "सामान्यतः उपचार"
+    },
+    "imageAlt": {
+      "en": "Cross-section of a tooth showing the depth of decay",
+      "mr": "कीड किती खोल आहे ते दाखवणारा दाताचा छेद"
+    },
+    "stages": [
+      {
+        "name": {
+          "en": "Enamel",
+          "mr": "इनॅमल (बाहेरचा थर)"
+        },
+        "feel": {
+          "en": "Often nothing. A white or brown spot may appear.",
+          "mr": "बहुतेक वेळा काहीच नाही. पांढरा किंवा तपकिरी डाग दिसू शकतो."
+        },
+        "care": {
+          "en": "Fluoride care, cleaning and review.",
+          "mr": "फ्लोराइड, स्वच्छता आणि पुनर्तपासणी."
+        },
+        "slug": "childrens-dentistry"
+      },
+      {
+        "name": {
+          "en": "Dentine",
+          "mr": "डेन्टिन (आतील थर)"
+        },
+        "feel": {
+          "en": "Sensitivity to sweet, hot or cold.",
+          "mr": "गोड, गरम किंवा थंड लागल्यावर कळ."
+        },
+        "care": {
+          "en": "Usually a filling.",
+          "mr": "साधारणतः फिलिंग."
+        },
+        "slug": "digital-xray-opg"
+      },
+      {
+        "name": {
+          "en": "Pulp",
+          "mr": "पल्प (नस)"
+        },
+        "feel": {
+          "en": "Strong or lingering pain, often at night.",
+          "mr": "तीव्र किंवा बराच वेळ टिकणारे दुखणे, अनेकदा रात्री."
+        },
+        "care": {
+          "en": "Root canal treatment.",
+          "mr": "रूट कॅनाल ट्रीटमेंट."
+        },
+        "slug": "root-canal-treatment"
+      },
+      {
+        "name": {
+          "en": "Abscess",
+          "mr": "पू होणे"
+        },
+        "feel": {
+          "en": "Swelling, pus or pain on biting. See a dentist urgently.",
+          "mr": "सूज, पू किंवा चावताना दुखणे. तातडीने दंतवैद्याकडे जा."
+        },
+        "care": {
+          "en": "Root canal treatment or removal of the tooth.",
+          "mr": "रूट कॅनाल किंवा दात काढणे."
+        },
+        "slug": "root-canal-treatment"
+      }
+    ]
+  }
+}

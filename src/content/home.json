@@ -1,0 +1,431 @@
+{
+  "meta": {
+    "title": {
+      "en": "Dentist in Latur | Devgiri Dental Solutions, Ausa Road",
+      "mr": "लातूरमधील दातांचा दवाखाना | देवगिरी डेन्टल सोल्युशन्स, औसा रोड"
+    },
+    "description": {
+      "en": "Dental clinic at Khardekar Stop, Ausa Road, Latur: root canal treatment, dental implants, dentures, children's dentistry, digital X-ray and OPG.",
+      "mr": "खर्डेकर स्टॉप, औसा रोड, लातूर येथील दातांचा दवाखाना: रूट कॅनाल, डेंटल इम्प्लांट, कवळी, लहान मुलांचे दंतोपचार, डिजिटल एक्स-रे व ओपीजी."
+    }
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "Dental clinic on Ausa Road, Latur",
+      "mr": "औसा रोड, लातूर येथील दातांचा दवाखाना"
+    },
+    "title": {
+      "en": "At the service of your smile",
+      "mr": "आपल्या हास्याच्या सेवेत"
+    },
+    "text": {
+      "en": "Family dental care under one roof, from a child's first check-up to root canals, implants and complete dentures.",
+      "mr": "लहान मुलांच्या पहिल्या तपासणीपासून रूट कॅनाल, इम्प्लांट आणि संपूर्ण कवळीपर्यंत, संपूर्ण कुटुंबासाठी एकाच छताखाली दंतसेवा."
+    }
+  },
+  "stats": [
+    {
+      "value": "2009",
+      "label": {
+        "en": "Serving Latur since",
+        "mr": "पासून लातूरच्या सेवेत"
+      }
+    },
+    {
+      "value": "2",
+      "label": {
+        "en": "Dental surgeons",
+        "mr": "दंत शल्यचिकित्सक"
+      }
+    },
+    {
+      "value": "3",
+      "label": {
+        "en": "Level sterilisation protocol",
+        "mr": "स्तरीय निर्जंतुकीकरण"
+      }
+    },
+    {
+      "value": "OPG",
+      "label": {
+        "en": "Full-jaw X-ray in the clinic",
+        "mr": "संपूर्ण जबड्याचा एक्स-रे दवाखान्यातच"
+      }
+    }
+  ],
+  "services": {
+    "eyebrow": {
+      "en": "Treatments",
+      "mr": "उपचार"
+    },
+    "title": {
+      "en": "Care for every stage of life",
+      "mr": "प्रत्येक वयासाठी दंतसेवा"
+    },
+    "text": {
+      "en": "Choose a treatment to learn what it involves and when it may help.",
+      "mr": "उपचार निवडा आणि त्यात काय होते व तो केव्हा उपयोगी ठरतो ते जाणून घ्या."
+    }
+  },
+  "journey": {
+    "eyebrow": {
+      "en": "Your visit",
+      "mr": "तुमची भेट"
+    },
+    "title": {
+      "en": "What happens at the clinic",
+      "mr": "दवाखान्यात काय होते"
+    },
+    "steps": [
+      {
+        "title": {
+          "en": "Consultation",
+          "mr": "सल्लामसलत"
+        },
+        "text": {
+          "en": "You describe the problem, health conditions and medicines you take.",
+          "mr": "तुम्ही तक्रार, इतर आजार आणि सुरू असलेली औषधे सांगता."
+        }
+      },
+      {
+        "title": {
+          "en": "Examination and imaging",
+          "mr": "तपासणी व एक्स-रे"
+        },
+        "text": {
+          "en": "Intraoral camera, digital X-ray or OPG are used when needed.",
+          "mr": "गरजेनुसार इन्ट्राओरल कॅमेरा, डिजिटल एक्स-रे किंवा ओपीजी वापरले जाते."
+        }
+      },
+      {
+        "title": {
+          "en": "Plan and consent",
+          "mr": "उपचार योजना व संमती"
+        },
+        "text": {
+          "en": "Options, expected visits, risks and charges are explained before treatment starts.",
+          "mr": "उपचार सुरू करण्यापूर्वी पर्याय, लागणाऱ्या भेटी, संभाव्य धोके आणि खर्च समजावून सांगितला जातो."
+        }
+      },
+      {
+        "title": {
+          "en": "Treatment and follow-up",
+          "mr": "उपचार व पाठपुरावा"
+        },
+        "text": {
+          "en": "Treatment is carried out and you are advised on home care and review visits.",
+          "mr": "उपचारानंतर घरी घ्यायची काळजी आणि पुढील तपासणीबाबत मार्गदर्शन केले जाते."
+        }
+      }
+    ]
+  },
+  "tech": {
+    "eyebrow": {
+      "en": "In the clinic",
+      "mr": "दवाखान्यातील सुविधा"
+    },
+    "title": {
+      "en": "Equipment and safety",
+      "mr": "उपकरणे आणि सुरक्षितता"
+    },
+    "items": [
+      {
+        "title": {
+          "en": "In-house Vatech OPG",
+          "mr": "दवाखान्यातच Vatech ओपीजी"
+        },
+        "text": {
+          "en": "A single image of both jaws, without going elsewhere.",
+          "mr": "दोन्ही जबड्यांचे एकत्रित चित्र, बाहेर जाण्याची गरज नाही."
+        }
+      },
+      {
+        "title": {
+          "en": "Digital X-ray (RVG)",
+          "mr": "डिजिटल एक्स-रे (RVG)"
+        },
+        "text": {
+          "en": "Close-up tooth images visible on screen within moments.",
+          "mr": "दाताचा जवळून घेतलेला एक्स-रे काही क्षणांत स्क्रीनवर."
+        }
+      },
+      {
+        "title": {
+          "en": "Intraoral camera",
+          "mr": "इन्ट्राओरल कॅमेरा"
+        },
+        "text": {
+          "en": "See on screen what the dentist sees in your mouth.",
+          "mr": "दंतवैद्याला तोंडात जे दिसते ते तुम्हीही स्क्रीनवर पाहू शकता."
+        }
+      },
+      {
+        "title": {
+          "en": "Three-level sterilisation",
+          "mr": "त्रिस्तरीय निर्जंतुकीकरण"
+        },
+        "text": {
+          "en": "Instruments go through a three-step disinfection and sterilisation process.",
+          "mr": "उपकरणे तीन टप्प्यांत स्वच्छ व निर्जंतुक केली जातात."
+        }
+      },
+      {
+        "title": {
+          "en": "Conscious sedation",
+          "mr": "कॉन्शस सेडेशन"
+        },
+        "text": {
+          "en": "Nitrous oxide-oxygen (happy gas) for suitable children, using a Baldus analog unit.",
+          "mr": "योग्य लहान मुलांसाठी Baldus Analog उपकरणाद्वारे नायट्रस ऑक्साइड-ऑक्सिजन (हॅपी गॅस)."
+        }
+      },
+      {
+        "title": {
+          "en": "Separate children's room",
+          "mr": "बाल दंतोपचारासाठी स्वतंत्र कक्ष"
+        },
+        "text": {
+          "en": "A dedicated space for young patients.",
+          "mr": "लहान रुग्णांसाठी वेगळी जागा."
+        }
+      }
+    ]
+  },
+  "cta": {
+    "title": {
+      "en": "Tooth pain or due for a check-up?",
+      "mr": "दात दुखतोय किंवा तपासणी करायची आहे?"
+    },
+    "text": {
+      "en": "Call the clinic or send an appointment request on WhatsApp.",
+      "mr": "दवाखान्यात फोन करा किंवा व्हॉट्सॲपवर अपॉइंटमेंट विनंती पाठवा."
+    }
+  },
+  "explorer": {
+    "eyebrow": {
+      "en": "Interactive tooth map",
+      "mr": "परस्परसंवादी दंत नकाशा"
+    },
+    "title": {
+      "en": "Meet your teeth",
+      "mr": "आपल्या दातांची ओळख"
+    },
+    "text": {
+      "en": "Tap a tooth to see what it does and which care is often related to it.",
+      "mr": "दातावर टॅप करा आणि त्याचे काम व त्याच्याशी संबंधित उपचार जाणून घ्या."
+    },
+    "upper": {
+      "en": "Upper jaw",
+      "mr": "वरचा जबडा"
+    },
+    "lower": {
+      "en": "Lower jaw",
+      "mr": "खालचा जबडा"
+    },
+    "count": {
+      "en": "In an adult mouth",
+      "mr": "प्रौढांच्या तोंडात"
+    },
+    "related": {
+      "en": "Related care",
+      "mr": "संबंधित उपचार"
+    },
+    "types": [
+      {
+        "id": "incisor",
+        "name": {
+          "en": "Incisors",
+          "mr": "पटाशीचे दात"
+        },
+        "count": {
+          "en": "8 teeth",
+          "mr": "८ दात"
+        },
+        "job": {
+          "en": "Cut food and support clear speech and the look of your smile.",
+          "mr": "अन्न कापतात, स्पष्ट बोलण्यास आणि हसण्याच्या सौंदर्यात मदत करतात."
+        },
+        "care": [
+          "crowns-smile-designing",
+          "orthodontic-treatment"
+        ]
+      },
+      {
+        "id": "canine",
+        "name": {
+          "en": "Canines",
+          "mr": "सुळे"
+        },
+        "count": {
+          "en": "4 teeth",
+          "mr": "४ दात"
+        },
+        "job": {
+          "en": "Pointed teeth that hold and tear food.",
+          "mr": "टोकदार दात अन्न पकडतात आणि तोडतात."
+        },
+        "care": [
+          "orthodontic-treatment",
+          "crowns-smile-designing"
+        ]
+      },
+      {
+        "id": "premolar",
+        "name": {
+          "en": "Premolars",
+          "mr": "उपदाढा"
+        },
+        "count": {
+          "en": "8 teeth",
+          "mr": "८ दात"
+        },
+        "job": {
+          "en": "Crush and grind food.",
+          "mr": "अन्न चुरतात आणि बारीक करतात."
+        },
+        "care": [
+          "root-canal-treatment",
+          "dental-implants"
+        ]
+      },
+      {
+        "id": "molar",
+        "name": {
+          "en": "Molars",
+          "mr": "दाढा"
+        },
+        "count": {
+          "en": "8 teeth",
+          "mr": "८ दात"
+        },
+        "job": {
+          "en": "Do most of the chewing. Their grooves can trap food and decay.",
+          "mr": "चावण्याचे बहुतेक काम करतात. त्यांच्या खाचांमध्ये अन्न अडकून कीड लागू शकते."
+        },
+        "care": [
+          "root-canal-treatment",
+          "dental-implants",
+          "childrens-dentistry"
+        ]
+      },
+      {
+        "id": "wisdom",
+        "name": {
+          "en": "Wisdom teeth",
+          "mr": "अक्कलदाढा"
+        },
+        "count": {
+          "en": "Up to 4 teeth",
+          "mr": "४ पर्यंत दात"
+        },
+        "job": {
+          "en": "The last molars to appear. Some stay stuck and cause trouble.",
+          "mr": "सर्वात शेवटी येणाऱ्या दाढा. काही अडकून राहतात आणि त्रास देतात."
+        },
+        "care": [
+          "gum-and-oral-surgery",
+          "digital-xray-opg"
+        ]
+      }
+    ]
+  },
+  "finder": {
+    "eyebrow": {
+      "en": "Treatment finder",
+      "mr": "उपचार शोधक"
+    },
+    "title": {
+      "en": "What brings you in?",
+      "mr": "तुम्हाला काय त्रास आहे?"
+    },
+    "text": {
+      "en": "Pick a concern to see related treatments. This is a guide, not a diagnosis.",
+      "mr": "तक्रार निवडा आणि संबंधित उपचार पहा. हे केवळ मार्गदर्शन आहे, निदान नाही."
+    },
+    "result": {
+      "en": "You can read about",
+      "mr": "तुम्ही याविषयी वाचू शकता"
+    },
+    "concerns": [
+      {
+        "label": {
+          "en": "Toothache",
+          "mr": "दातदुखी"
+        },
+        "slugs": [
+          "root-canal-treatment",
+          "digital-xray-opg"
+        ]
+      },
+      {
+        "label": {
+          "en": "Bleeding gums",
+          "mr": "हिरड्यांतून रक्त"
+        },
+        "slugs": [
+          "gum-and-oral-surgery"
+        ]
+      },
+      {
+        "label": {
+          "en": "Missing teeth",
+          "mr": "दात पडले आहेत"
+        },
+        "slugs": [
+          "dental-implants",
+          "dentures"
+        ]
+      },
+      {
+        "label": {
+          "en": "Crooked teeth",
+          "mr": "वेडेवाकडे दात"
+        },
+        "slugs": [
+          "orthodontic-treatment"
+        ]
+      },
+      {
+        "label": {
+          "en": "My child's teeth",
+          "mr": "मुलांचे दात"
+        },
+        "slugs": [
+          "childrens-dentistry"
+        ]
+      },
+      {
+        "label": {
+          "en": "Broken or stained tooth",
+          "mr": "तुटलेला किंवा डागलेला दात"
+        },
+        "slugs": [
+          "crowns-smile-designing"
+        ]
+      },
+      {
+        "label": {
+          "en": "Ulcer or patch",
+          "mr": "व्रण किंवा चट्टा"
+        },
+        "slugs": [
+          "oral-cancer-screening"
+        ]
+      }
+    ]
+  },
+  "promo": {
+    "title": {
+      "en": "Which teeth come at what age?",
+      "mr": "कोणत्या वयात कोणते दात येतात?"
+    },
+    "text": {
+      "en": "Slide through the years and watch milk teeth give way to permanent teeth.",
+      "mr": "वय बदलून पहा आणि दुधाचे दात जाऊन कायमचे दात कसे येतात ते जाणून घ्या."
+    },
+    "button": {
+      "en": "Open the tooth timeline",
+      "mr": "दातांचा प्रवास पहा"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "title": {
+      "en": "About the Clinic",
+      "mr": "दवाखान्याविषयी"
+    },
+    "description": {
+      "en": "Devgiri Dental Solutions, a dental clinic in Latur serving patients since 2009.",
+      "mr": "२००९ पासून रुग्णसेवेत असलेला लातूरमधील देवगिरी डेन्टल सोल्युशन्स दातांचा दवाखाना."
+    }
+  },
+  "title": {
+    "en": "About the clinic",
+    "mr": "दवाखान्याविषयी"
+  },
+  "text": [
+    {
+      "en": "Devgiri Dental Solutions is a dental clinic run by Dr. Ganesh Panhale and Dr. Nilam Jadhav Panhale in Latur, with a practice history going back to 2009.",
+      "mr": "देवगिरी डेन्टल सोल्युशन्स हा डॉ. गणेश पन्हाळे आणि डॉ. निलम जाधव पन्हाळे यांचा लातूरमधील दातांचा दवाखाना आहे. येथील सेवेचा प्रवास २००९ पासून सुरू आहे."
+    },
+    {
+      "en": "The clinic brings imaging, tooth-saving treatment, tooth replacement and children's care together in one place.",
+      "mr": "एक्स-रे सुविधा, दात वाचवणारे उपचार, नवीन दात बसवणे आणि लहान मुलांची दंतसेवा येथे एकाच ठिकाणी उपलब्ध आहे."
+    }
+  ],
+  "valuesTitle": {
+    "en": "What patients can expect",
+    "mr": "रुग्णांसाठी आमची बांधिलकी"
+  },
+  "values": [
+    {
+      "title": {
+        "en": "Clear information",
+        "mr": "स्पष्ट माहिती"
+      },
+      "text": {
+        "en": "Options, risks and charges explained before treatment.",
+        "mr": "उपचारापूर्वी पर्याय, धोके आणि खर्च समजावला जातो."
+      }
+    },
+    {
+      "title": {
+        "en": "Consent",
+        "mr": "संमती"
+      },
+      "text": {
+        "en": "Treatment begins only with your informed consent.",
+        "mr": "तुमच्या माहितीपूर्ण संमतीनंतरच उपचार सुरू होतात."
+      }
+    },
+    {
+      "title": {
+        "en": "Confidentiality",
+        "mr": "गोपनीयता"
+      },
+      "text": {
+        "en": "Your health information is treated as confidential.",
+        "mr": "तुमची आरोग्यविषयक माहिती गोपनीय ठेवली जाते."
+      }
+    }
+  ],
+  "photoAlt": {
+    "en": "Front view of the Devgiri Dental Solutions clinic building in Latur",
+    "mr": "लातूरमधील देवगिरी डेन्टल सोल्युशन्स दवाखान्याच्या इमारतीचे समोरील दृश्य"
+  }
+}

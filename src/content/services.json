@@ -1,0 +1,555 @@
+{
+  "meta": {
+    "title": {
+      "en": "Dental Treatments in Latur",
+      "mr": "लातूरमधील दंतोपचार"
+    },
+    "description": {
+      "en": "Root canal, implants, dentures, children's dentistry, crowns, braces, gum care, OPG and oral cancer check at Devgiri Dental Solutions, Latur.",
+      "mr": "रूट कॅनाल, इम्प्लांट, कवळी, बाल दंतोपचार, क्राऊन, दात सरळ करणे, हिरड्यांचे उपचार, ओपीजी व तोंडाचा कर्करोग तपासणी."
+    }
+  },
+  "title": {
+    "en": "Treatments",
+    "mr": "उपचार"
+  },
+  "intro": {
+    "en": "Filter by what you need. A dentist will confirm which treatment suits you after examination.",
+    "mr": "गरजेनुसार निवडा. तुमच्यासाठी कोणता उपचार योग्य आहे हे तपासणीनंतर दंतवैद्य सांगतील."
+  },
+  "labels": {
+    "what": {
+      "en": "What it is",
+      "mr": "हा उपचार काय आहे"
+    },
+    "when": {
+      "en": "When to consider it",
+      "mr": "केव्हा विचार करावा"
+    },
+    "steps": {
+      "en": "What to expect",
+      "mr": "उपचाराचे टप्पे"
+    },
+    "care": {
+      "en": "Good to know",
+      "mr": "लक्षात ठेवा"
+    },
+    "related": {
+      "en": "Other treatments",
+      "mr": "इतर उपचार"
+    }
+  },
+  "categories": {
+    "all": {
+      "en": "All",
+      "mr": "सर्व"
+    },
+    "diagnosis": {
+      "en": "Diagnosis",
+      "mr": "निदान"
+    },
+    "restore": {
+      "en": "Save teeth",
+      "mr": "दात वाचवणे"
+    },
+    "replace": {
+      "en": "Replace teeth",
+      "mr": "दात बसवणे"
+    },
+    "child": {
+      "en": "Children",
+      "mr": "लहान मुले"
+    },
+    "cosmetic": {
+      "en": "Appearance and alignment",
+      "mr": "सौंदर्य व संरेखन"
+    },
+    "surgery": {
+      "en": "Gums and surgery",
+      "mr": "हिरड्या व शस्त्रक्रिया"
+    }
+  },
+  "also": {
+    "title": {
+      "en": "Also available",
+      "mr": "याशिवाय"
+    },
+    "items": [
+      {
+        "en": "Emphasis on saving broken and heavily decayed natural teeth",
+        "mr": "तुटलेले व जास्त किडलेले नैसर्गिक दात वाचवण्यावर भर"
+      },
+      {
+        "en": "Intraoral camera examination",
+        "mr": "इन्ट्राओरल कॅमेऱ्याने तपासणी"
+      },
+      {
+        "en": "Measures to protect children's teeth from future decay",
+        "mr": "मुलांचे दात भविष्यात किडू नयेत यासाठी उपचार"
+      },
+      {
+        "en": "Treatment planned with attention to pain control",
+        "mr": "वेदना नियंत्रणाकडे लक्ष देऊन उपचार"
+      }
+    ]
+  },
+  "items": [
+    {
+      "slug": "digital-xray-opg",
+      "icon": "scan",
+      "category": "diagnosis",
+      "title": {
+        "en": "Digital X-ray and OPG",
+        "mr": "डिजिटल एक्स-रे आणि ओपीजी"
+      },
+      "summary": {
+        "en": "Digital X-ray (RVG) of single teeth and full-jaw OPG inside the clinic.",
+        "mr": "एका दाताचा डिजिटल एक्स-रे (RVG) आणि संपूर्ण जबड्याचा ओपीजी दवाखान्यातच."
+      },
+      "what": {
+        "en": "RVG gives a detailed image of one or a few teeth. OPG is a panoramic image showing both jaws, all teeth and nearby structures.",
+        "mr": "RVG मध्ये एक किंवा काही दातांचे सविस्तर चित्र मिळते. ओपीजी हा दोन्ही जबडे, सर्व दात आणि जवळचे भाग दाखवणारा मोठा एक्स-रे आहे."
+      },
+      "when": [
+        {
+          "en": "Tooth pain or swelling",
+          "mr": "दातदुखी किंवा सूज"
+        },
+        {
+          "en": "Planning implants or braces",
+          "mr": "इम्प्लांट किंवा दात सरळ करण्याचे नियोजन"
+        },
+        {
+          "en": "Checking wisdom teeth",
+          "mr": "अक्कलदाढेची तपासणी"
+        }
+      ],
+      "steps": [
+        {
+          "en": "The dentist decides which image is needed",
+          "mr": "कोणता एक्स-रे हवा हे दंतवैद्य ठरवतात"
+        },
+        {
+          "en": "The image is taken in a few moments",
+          "mr": "काही क्षणांत एक्स-रे घेतला जातो"
+        },
+        {
+          "en": "Findings are explained on screen",
+          "mr": "निष्कर्ष स्क्रीनवर समजावले जातात"
+        }
+      ],
+      "care": {
+        "en": "Tell the dentist if you are or may be pregnant.",
+        "mr": "गर्भवती असाल किंवा तशी शक्यता असेल तर दंतवैद्याला जरूर सांगा."
+      }
+    },
+    {
+      "slug": "root-canal-treatment",
+      "icon": "tooth",
+      "category": "restore",
+      "title": {
+        "en": "Root canal treatment",
+        "mr": "रूट कॅनाल ट्रीटमेंट"
+      },
+      "summary": {
+        "en": "Treatment to save an infected tooth, in a single sitting where suitable.",
+        "mr": "किडलेला व संसर्ग झालेला दात वाचवण्यासाठी उपचार; योग्य असल्यास एकाच भेटीत."
+      },
+      "what": {
+        "en": "Infected pulp is removed from inside the tooth, the canals are cleaned, shaped and filled, and the tooth is restored.",
+        "mr": "दाताच्या आतील संसर्ग झालेला भाग (पल्प) काढून नलिका स्वच्छ करून भरल्या जातात आणि दात पूर्ववत केला जातो."
+      },
+      "when": [
+        {
+          "en": "Lingering sensitivity to hot or cold",
+          "mr": "गरम-थंड लागल्यावर बराच वेळ ठणकणे"
+        },
+        {
+          "en": "Pain on biting or at night",
+          "mr": "चावताना किंवा रात्री दात दुखणे"
+        },
+        {
+          "en": "Swelling or pus near a tooth",
+          "mr": "दाताजवळ सूज किंवा पू"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Local anaesthesia",
+          "mr": "भूल देणे"
+        },
+        {
+          "en": "Cleaning and shaping of canals",
+          "mr": "नलिका स्वच्छ करणे व आकार देणे"
+        },
+        {
+          "en": "Filling the canals",
+          "mr": "नलिका भरणे"
+        },
+        {
+          "en": "Filling or crown on the tooth",
+          "mr": "दातावर फिलिंग किंवा कॅप (क्राऊन)"
+        }
+      ],
+      "care": {
+        "en": "Single-sitting treatment is not suitable for every tooth. Avoid chewing hard food until the tooth is fully restored.",
+        "mr": "प्रत्येक दातासाठी एकाच भेटीतील उपचार योग्य नसतो. दात पूर्ण पूर्ववत होईपर्यंत कडक पदार्थ चावणे टाळा."
+      }
+    },
+    {
+      "slug": "dental-implants",
+      "icon": "implant",
+      "category": "replace",
+      "title": {
+        "en": "Dental implants",
+        "mr": "डेंटल इम्प्लांट"
+      },
+      "summary": {
+        "en": "Replacement of missing teeth with implant-supported fixed teeth.",
+        "mr": "गेलेल्या दातांच्या जागी इम्प्लांटच्या आधारे फिक्स दात."
+      },
+      "what": {
+        "en": "An implant is a small post placed in the jaw bone to act as an artificial root. A crown, bridge or denture is then attached to it.",
+        "mr": "इम्प्लांट म्हणजे जबड्याच्या हाडात बसवलेले कृत्रिम मूळ. त्यावर क्राऊन, ब्रिज किंवा कवळी बसवली जाते."
+      },
+      "when": [
+        {
+          "en": "One or more missing teeth",
+          "mr": "एक किंवा अनेक दात पडलेले असणे"
+        },
+        {
+          "en": "A loose complete denture",
+          "mr": "सैल होणारी कवळी"
+        },
+        {
+          "en": "Wish to avoid grinding neighbouring teeth",
+          "mr": "शेजारचे दात न घासता दात बसवायचा असल्यास"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Examination, OPG and health review",
+          "mr": "तपासणी, ओपीजी व आरोग्याचा आढावा"
+        },
+        {
+          "en": "Placement of the implant",
+          "mr": "इम्प्लांट बसवणे"
+        },
+        {
+          "en": "Healing period, often some months",
+          "mr": "जखम भरून येण्याचा काळ, साधारण काही महिने"
+        },
+        {
+          "en": "Fixing the artificial teeth",
+          "mr": "कृत्रिम दात बसवणे"
+        }
+      ],
+      "care": {
+        "en": "Diabetes, smoking and bone quantity affect suitability and results. Clean around implants daily.",
+        "mr": "मधुमेह, धूम्रपान आणि हाडाचे प्रमाण यांचा योग्यतेवर व परिणामांवर प्रभाव पडतो. इम्प्लांटभोवती रोज स्वच्छता ठेवा."
+      }
+    },
+    {
+      "slug": "dentures",
+      "icon": "denture",
+      "category": "replace",
+      "title": {
+        "en": "Dentures (including BPS)",
+        "mr": "कवळी (BPS सह)"
+      },
+      "summary": {
+        "en": "Complete and partial dentures, BPS dentures and implant-supported fixed dentures.",
+        "mr": "संपूर्ण व अर्धवट कवळी, BPS कवळी आणि इम्प्लांटवर बसवलेली फिक्स कवळी."
+      },
+      "what": {
+        "en": "A denture replaces many or all teeth. BPS is a structured system of impressions and fabrication; implant support can hold a denture more firmly.",
+        "mr": "कवळी अनेक किंवा सर्व दातांची जागा घेते. BPS ही माप घेण्याची व कवळी बनवण्याची टप्प्याटप्प्याची पद्धत आहे; इम्प्लांटच्या आधारे कवळी अधिक घट्ट बसू शकते."
+      },
+      "when": [
+        {
+          "en": "Many or all teeth missing",
+          "mr": "अनेक किंवा सर्व दात गेलेले असणे"
+        },
+        {
+          "en": "Difficulty chewing or speaking",
+          "mr": "चावताना किंवा बोलताना अडचण"
+        },
+        {
+          "en": "An old denture that no longer fits",
+          "mr": "जुनी कवळी नीट न बसणे"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Impressions and bite records",
+          "mr": "माप आणि चाव्याची नोंद"
+        },
+        {
+          "en": "Trial fitting",
+          "mr": "ट्रायल"
+        },
+        {
+          "en": "Delivery and adjustments",
+          "mr": "कवळी देणे व आवश्यक बदल"
+        }
+      ],
+      "care": {
+        "en": "Remove and clean removable dentures daily and attend review visits.",
+        "mr": "काढता येणारी कवळी रोज काढून स्वच्छ करा आणि तपासणीसाठी या."
+      }
+    },
+    {
+      "slug": "childrens-dentistry",
+      "icon": "child",
+      "category": "child",
+      "title": {
+        "en": "Children's dentistry",
+        "mr": "लहान मुलांचे दंतोपचार"
+      },
+      "summary": {
+        "en": "Preventive care, a separate room and conscious sedation for suitable children.",
+        "mr": "प्रतिबंधात्मक उपचार, स्वतंत्र कक्ष आणि योग्य मुलांसाठी कॉन्शस सेडेशन."
+      },
+      "what": {
+        "en": "Care covers cavity prevention, treatment of milk and permanent teeth, and guidance for ages 6 to 15 to reduce future problems.",
+        "mr": "दात किडू नयेत यासाठी उपचार, दुधाच्या व कायमच्या दातांवर उपचार आणि ६ ते १५ वयातील मुलांसाठी पुढील अडचणी टाळण्याचे मार्गदर्शन."
+      },
+      "when": [
+        {
+          "en": "First tooth or first birthday",
+          "mr": "पहिला दात आल्यावर किंवा पहिल्या वाढदिवसापर्यंत"
+        },
+        {
+          "en": "Black spots or tooth pain",
+          "mr": "दातांवर काळे डाग किंवा दुखणे"
+        },
+        {
+          "en": "Crowded or late-erupting teeth",
+          "mr": "वाकडे किंवा उशिरा येणारे दात"
+        }
+      ],
+      "steps": [
+        {
+          "en": "A friendly first look",
+          "mr": "मुलाला सोयीचे वाटेल अशी पहिली तपासणी"
+        },
+        {
+          "en": "Preventive care such as fluoride or sealants when advised",
+          "mr": "गरजेनुसार फ्लोराइड किंवा सीलंटसारखे प्रतिबंधात्मक उपचार"
+        },
+        {
+          "en": "Sedation only after assessment and parental consent",
+          "mr": "तपासणी आणि पालकांच्या संमतीनंतरच सेडेशन"
+        }
+      ],
+      "care": {
+        "en": "Brush twice a day with a fluoride toothpaste in an age-appropriate amount, and limit sugary snacks.",
+        "mr": "वयानुसार योग्य प्रमाणात फ्लोराइड टूथपेस्टने दिवसातून दोनदा दात घासा आणि गोड पदार्थ कमी द्या."
+      }
+    },
+    {
+      "slug": "crowns-smile-designing",
+      "icon": "smile",
+      "category": "cosmetic",
+      "title": {
+        "en": "Metal-free crowns and smile designing",
+        "mr": "मेटल-फ्री क्राऊन आणि स्माईल डिझायनिंग"
+      },
+      "summary": {
+        "en": "Tooth-coloured crowns and aesthetic dental treatment.",
+        "mr": "दाताच्या रंगाचे क्राऊन आणि दातांचे सौंदर्यवर्धक उपचार."
+      },
+      "what": {
+        "en": "Options such as bonding, veneers, whitening or metal-free crowns are planned according to the condition of your teeth and gums.",
+        "mr": "दात व हिरड्यांच्या स्थितीनुसार बाँडिंग, व्हिनीअर, दात पांढरे करणे किंवा मेटल-फ्री क्राऊन यांसारखे पर्याय ठरवले जातात."
+      },
+      "when": [
+        {
+          "en": "Chipped or broken tooth",
+          "mr": "तुटलेला किंवा टवका उडालेला दात"
+        },
+        {
+          "en": "Gaps or discolouration",
+          "mr": "दातांतील फट किंवा रंग बदलणे"
+        },
+        {
+          "en": "A tooth after root canal treatment",
+          "mr": "रूट कॅनाल केलेला दात"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Discussion of your concerns",
+          "mr": "तुमच्या अपेक्षांवर चर्चा"
+        },
+        {
+          "en": "Examination and options",
+          "mr": "तपासणी व पर्याय"
+        },
+        {
+          "en": "Treatment in one or more visits",
+          "mr": "एक किंवा अधिक भेटींत उपचार"
+        }
+      ],
+      "care": {
+        "en": "Results differ from person to person.",
+        "mr": "परिणाम व्यक्तीनुसार वेगवेगळे असतात."
+      }
+    },
+    {
+      "slug": "orthodontic-treatment",
+      "icon": "braces",
+      "category": "cosmetic",
+      "title": {
+        "en": "Straightening of irregular teeth",
+        "mr": "वेडेवाकडे दात सरळ करणे"
+      },
+      "summary": {
+        "en": "Orthodontic treatment for crooked, crowded or forward teeth.",
+        "mr": "वाकडे, गर्दी झालेले किंवा पुढे आलेले दात सरळ करण्याचे उपचार."
+      },
+      "what": {
+        "en": "Appliances apply gentle, controlled force to move teeth into better positions over time.",
+        "mr": "विशेष साधनांद्वारे हलका व नियंत्रित दाब देऊन दात हळूहळू योग्य जागी आणले जातात."
+      },
+      "when": [
+        {
+          "en": "Crowded or spaced teeth",
+          "mr": "दातांची गर्दी किंवा फटी"
+        },
+        {
+          "en": "Upper teeth jutting forward",
+          "mr": "वरचे दात पुढे येणे"
+        },
+        {
+          "en": "Bite that does not meet properly",
+          "mr": "वरचे-खालचे दात नीट न जुळणे"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Records and X-rays",
+          "mr": "नोंदी व एक्स-रे"
+        },
+        {
+          "en": "Fitting the appliance",
+          "mr": "साधन बसवणे"
+        },
+        {
+          "en": "Periodic adjustment visits",
+          "mr": "ठराविक काळाने तपासणी"
+        },
+        {
+          "en": "Retainer to hold the result",
+          "mr": "निकाल टिकवण्यासाठी रिटेनर"
+        }
+      ],
+      "care": {
+        "en": "Careful cleaning during treatment helps prevent decay and gum problems.",
+        "mr": "उपचारादरम्यान काळजीपूर्वक स्वच्छता ठेवल्यास कीड व हिरड्यांचे त्रास टळतात."
+      }
+    },
+    {
+      "slug": "gum-and-oral-surgery",
+      "icon": "gum",
+      "category": "surgery",
+      "title": {
+        "en": "Gum care and wisdom tooth surgery",
+        "mr": "हिरड्यांचे उपचार आणि अक्कलदाढ शस्त्रक्रिया"
+      },
+      "summary": {
+        "en": "Diagnosis and treatment of gum disease; doctors available for gum and wisdom tooth procedures.",
+        "mr": "हिरड्यांच्या आजारांचे निदान व उपचार; हिरडी व अक्कलदाढ शस्त्रक्रियांसाठी डॉक्टर उपलब्ध."
+      },
+      "what": {
+        "en": "Gum care ranges from professional cleaning to surgical treatment. Impacted wisdom teeth may need surgical removal.",
+        "mr": "व्यावसायिक स्वच्छतेपासून शस्त्रक्रियेपर्यंत हिरड्यांचे उपचार केले जातात. अडकलेली अक्कलदाढ शस्त्रक्रियेने काढावी लागू शकते."
+      },
+      "when": [
+        {
+          "en": "Bleeding or swollen gums",
+          "mr": "हिरड्यांतून रक्त किंवा सूज"
+        },
+        {
+          "en": "Bad breath or loose teeth",
+          "mr": "तोंडाची दुर्गंधी किंवा हलणारे दात"
+        },
+        {
+          "en": "Pain behind the last molar",
+          "mr": "शेवटच्या दाढेच्या मागे दुखणे"
+        }
+      ],
+      "steps": [
+        {
+          "en": "Gum examination and X-ray",
+          "mr": "हिरड्यांची तपासणी व एक्स-रे"
+        },
+        {
+          "en": "Cleaning or planned procedure",
+          "mr": "स्वच्छता किंवा नियोजित शस्त्रक्रिया"
+        },
+        {
+          "en": "Aftercare advice and review",
+          "mr": "नंतरच्या काळजीचा सल्ला व पुनर्तपासणी"
+        }
+      ],
+      "care": {
+        "en": "Follow post-procedure instructions and report continued bleeding, fever or increasing swelling.",
+        "mr": "सांगितलेली काळजी घ्या. रक्तस्राव थांबत नसेल, ताप आला किंवा सूज वाढली तर लगेच कळवा."
+      }
+    },
+    {
+      "slug": "oral-cancer-screening",
+      "icon": "shield",
+      "category": "surgery",
+      "title": {
+        "en": "Oral cancer check and counselling",
+        "mr": "तोंडाचा कर्करोग तपासणी व समुपदेशन"
+      },
+      "summary": {
+        "en": "Diagnosis, guidance on treatment and tobacco counselling.",
+        "mr": "निदान, उपचार मार्गदर्शन आणि तंबाखू सोडण्यासाठी समुपदेशन."
+      },
+      "what": {
+        "en": "The mouth is examined for patches, ulcers and other changes. Suspicious areas may need a biopsy and referral.",
+        "mr": "तोंडातील चट्टे, व्रण व इतर बदल तपासले जातात. संशयास्पद भागासाठी बायोप्सी व पुढील उपचारांसाठी पाठवणी लागू शकते."
+      },
+      "when": [
+        {
+          "en": "An ulcer not healing in two weeks",
+          "mr": "दोन आठवड्यांत न भरणारा व्रण"
+        },
+        {
+          "en": "White or red patch in the mouth",
+          "mr": "तोंडात पांढरा किंवा लाल चट्टा"
+        },
+        {
+          "en": "Tobacco, gutkha or areca nut use",
+          "mr": "तंबाखू, गुटखा किंवा सुपारीचे सेवन"
+        },
+        {
+          "en": "Reduced mouth opening",
+          "mr": "तोंड कमी उघडणे"
+        }
+      ],
+      "steps": [
+        {
+          "en": "History of habits and symptoms",
+          "mr": "सवयी व लक्षणांची माहिती"
+        },
+        {
+          "en": "Examination of the whole mouth",
+          "mr": "संपूर्ण तोंडाची तपासणी"
+        },
+        {
+          "en": "Advice, tests or referral",
+          "mr": "सल्ला, चाचण्या किंवा संदर्भ"
+        }
+      ],
+      "care": {
+        "en": "Stopping tobacco and areca nut lowers risk. Early examination matters.",
+        "mr": "तंबाखू व सुपारी सोडल्याने धोका कमी होतो. लवकर तपासणी महत्त्वाची आहे."
+      }
+    }
+  ]
+}
